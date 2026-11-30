@@ -6,6 +6,7 @@
 
   **A fast, modern, privacy-first Google Chrome extension (Manifest V3) to scan, validate, and organize bookmarks.**
 
+  [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/hakhiikalifpimgcopnfhojnncjedpgh?logo=googlechrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/chrome-bookmark-checker/hakhiikalifpimgcopnfhojnncjedpgh)
   [![CI](https://github.com/onurb120/ChromePluginBookmarkChecker/actions/workflows/ci.yml/badge.svg)](https://github.com/onurb120/ChromePluginBookmarkChecker/actions/workflows/ci.yml)
   [![CodeQL](https://github.com/onurb120/ChromePluginBookmarkChecker/actions/workflows/codeql.yml/badge.svg)](https://github.com/onurb120/ChromePluginBookmarkChecker/actions/workflows/codeql.yml)
   [![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](https://developer.chrome.com/docs/extensions/mv3/intro/)
@@ -99,6 +100,10 @@ flowchart TD
 ---
 
 ## 🚀 Getting Started
+
+### Install from Chrome Web Store
+
+Install the latest stable release directly from the [**Chrome Web Store**](https://chromewebstore.google.com/detail/chrome-bookmark-checker/hakhiikalifpimgcopnfhojnncjedpgh).
 
 ### Prerequisites
 
