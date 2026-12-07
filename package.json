@@ -22,19 +22,19 @@
   },
   "homepage": "https://github.com/onurb120/ChromePluginBookmarkChecker#readme",
   "dependencies": {
-    "lucide-react": "^1.82.0",
+    "lucide-react": "^1.87.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "^3.0.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@vitejs/plugin-react": "^6.3.0",
-    "autoprefixer": "^10.7.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.7.1",
     "jimp": "^1.6.1",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
   "overrides": {
