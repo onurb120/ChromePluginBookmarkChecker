@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/onurb120/ChromePluginBookmarkChecker#readme",
   "dependencies": {
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -34,7 +34,7 @@
     "jimp": "^1.6.1",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "overrides": {
